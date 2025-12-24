@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Wbot.Services | Automatización y Hosting de Próxima Generación</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #60a5fa 0%, #c084fc 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-[#0f172a] text-slate-200">
+
+    <!-- Navegación -->
+    <nav class="fixed w-full z-50 glass">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-extrabold tracking-tighter text-white">
+                Wbot<span class="text-blue-500">.Services</span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium text-sm">
+                <a href="#inicio" class="hover:text-blue-400 transition">Inicio</a>
+                <a href="#servicios" class="hover:text-blue-400 transition">Servicios</a>
+                <a href="#hosting" class="hover:text-blue-400 transition">Hosting</a>
+                <a href="#contacto" class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded-full transition shadow-lg shadow-blue-500/20">Empezar</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="relative pt-32 pb-20 px-6 overflow-hidden">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full pointer-events-none">
+            <div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-blue-600/20 rounded-full blur-[120px]"></div>
+            <div class="absolute bottom-[0%] right-[-10%] w-[30%] h-[30%] bg-purple-600/20 rounded-full blur-[100px]"></div>
+        </div>
+        
+        <div class="max-w-5xl mx-auto text-center relative z-10">
+            <span class="inline-block py-1 px-3 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-xs font-bold mb-6 tracking-widest uppercase">
+                Impulsando el Futuro Digital
+            </span>
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-6 leading-tight">
+                Potenciamos tu negocio con <span class="gradient-text">Tecnología Inteligente</span>
+            </h1>
+            <p class="text-slate-400 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
+                Expertos en automatización de procesos, hosting de alto rendimiento y soluciones digitales escalables para empresas modernas.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#servicios" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-10 rounded-2xl transition shadow-xl shadow-blue-600/20">
+                    Ver Servicios
+                </a>
+                <a href="#hosting" class="glass hover:bg-white/5 text-white font-bold py-4 px-10 rounded-2xl transition border border-white/10">
+                    Planes de Hosting
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios Section -->
+    <section id="servicios" class="py-24 px-6 bg-slate-900/50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Soluciones a tu Medida</h2>
+                <div class="w-20 h-1 bg-blue-500 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Automatización -->
+                <div class="p-8 rounded-3xl glass hover:border-blue-500/50 transition-all duration-300 group">
+                    <div class="w-14 h-14 bg-blue-500/10 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <svg class="w-8 h-8 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Automatizaciones</h3>
+                    <p class="text-slate-400">Implementamos bots y flujos de trabajo inteligentes para optimizar tu atención al cliente y procesos internos.</p>
+                </div>
+
+                <!-- Hosting -->
+                <div id="hosting" class="p-8 rounded-3xl glass border-blue-500/30 ring-1 ring-blue-500/20 bg-blue-500/5 transition-all duration-300">
+                    <div class="w-14 h-14 bg-blue-500/20 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3 text-blue-400">Hosting Premium</h3>
+                    <p class="text-slate-400">Servidores de alta velocidad con uptime del 99.9%, protección DDoS y soporte especializado 24/7.</p>
+                </div>
+
+                <!-- Desarrollo -->
+                <div class="p-8 rounded-3xl glass hover:border-purple-500/50 transition-all duration-300 group">
+                    <div class="w-14 h-14 bg-purple-500/10 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <svg class="w-8 h-8 text-purple-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3 text-purple-400">Desarrollo Web</h3>
+                    <p class="text-slate-400">Creamos aplicaciones y sitios web dinámicos, escalables y orientados a la conversión de clientes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contacto" class="py-20 px-6">
+        <div class="max-w-4xl mx-auto rounded-3xl gradient-bg p-12 text-center relative overflow-hidden bg-blue-600">
+            <div class="absolute top-0 right-0 p-8 opacity-10">
+                <svg class="w-48 h-48" fill="white" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+            </div>
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">¿Listo para escalar tu proyecto?</h2>
+            <p class="text-blue-100 text-lg mb-10">Cuéntanos tu idea y nuestro equipo de expertos en Wbot.Services la hará realidad.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="mailto:contacto@wbot.services" class="bg-white text-blue-600 font-extrabold py-4 px-10 rounded-2xl hover:bg-blue-50 transition">
+                    Contactar Ahora
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#0a0f1a] pt-16 pb-8 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-2">
+                    <div class="text-2xl font-extrabold text-white mb-6">
+                        Wbot<span class="text-blue-500">.Services</span>
+                    </div>
+                    <p class="text-slate-500 max-w-sm mb-6 italic">
+                        "Transformando la complejidad técnica en simplicidad operativa."
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Enlaces</h4>
+                    <ul class="space-y-2 text-slate-500 text-sm">
+                        <li><a href="#inicio" class="hover:text-blue-400">Inicio</a></li>
+                        <li><a href="#servicios" class="hover:text-blue-400">Servicios</a></li>
+                        <li><a href="#hosting" class="hover:text-blue-400">Hosting</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Legal</h4>
+                    <ul class="space-y-2 text-slate-500 text-sm">
+                        <li><a href="privacidad.html" class="hover:text-blue-400">Privacidad</a></li>
+                        <li><a href="#" class="hover:text-blue-400">Términos</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 pt-8 text-center text-slate-600 text-xs">
+                <p>&copy; 2025 Wbot.Services. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
